@@ -141,7 +141,7 @@ public class RmiClientConfig {
 
 4) **웹 서비스 배포하기**
 
-여태 구성한 서블릿을 톰캣에 배포하여야 한다.  WAR 파일 배포에 관한 [연관 글](https://xzio.tistory.com/1268) 참고가 필요하다. `.war` 빌드 절차는 예제 프로젝트의`build.gradle`에 정의되어 있으므로 `remoting.war` 를 바로 빌드할 수 있다.
+여태 구성한 서블릿을 톰캣에 배포하여야 한다.  WAR 파일 배포에 관한 [연관 글](https://xzio.tistory.com/1268) 참고가 필요하다. WAR 빌드 절차는 예제 프로젝트의`build.gradle`에 정의되어 있으므로 `remoting.war` 를 바로 빌드할 수 있다.
 
 톰캣에 배포 후 `http://localhost:8080/remoting` 접속 시  아래와 같은`index.html` 내용이 표시된다.  
 ![image](https://user-images.githubusercontent.com/15683098/141786497-6782f3c8-abed-4d40-9640-66b6c40205d0.png)
