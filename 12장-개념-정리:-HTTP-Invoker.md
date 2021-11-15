@@ -1,5 +1,9 @@
 HttpInvoker는 스프링 5.3에서 Deprecated된 기술입니다.
 
+HttpInvoker는 스프링 웹 애플리케이션에서 서비스를 손쉽게 HTTP 상에 노출하여 다른 앱에서 접근할 수 있도록 하는 기능이다.
+스프링 웹 서비스와 스프링 클라이언트 사이에서 활용하기 적합한 기술이다. 일종의 RPC로서
+클라이언트 코드의 원격 서비스 호출은 마치 서비스 인터페이스의 메서드를 그냥 사용하는 것처럼 느껴진다.
+
 ## 코드
 - 챕터 12 베이스  
 https://github.com/gilbutITbook/006987/tree/master/chapter12/base-remote
