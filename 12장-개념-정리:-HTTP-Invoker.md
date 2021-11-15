@@ -77,7 +77,7 @@ public class HttpInvokerConfig {
     }
 }
 ```
-`HttpInvokerServiceExporter` 빈은 노출하려는 서비스의 인터페이스와 구현체를 요구한다.
+`HttpInvokerServiceExporter` 빈은 노출하려는 서비스의 인터페이스와 구현체를 요구한다. **빈의 이름이 원격 서비스의 URL 매핑에 영향**을 주는 점을 기억하자.
 
 
 ## 서비스 프록시를 통한 원격 호출
@@ -150,6 +150,6 @@ public class RmiClientConfig {
 
 # 요약
 1. 웹 애플리케이션을 구성한다.
-2. 서비스를 `HttpInvokerServiceExporter`를 사용해 노출한다.
+2. 서비스를 `HttpInvokerServiceExporter`를 사용해 노출한다. 빈의 이름으로 원격 서비스의 URL 매핑을 설정할 수 있다.
 3. 원격 서비스의 HTTP 주소를 `HttpInvokerProxyFactoryBean`에 바인딩하면, 해당 서비스를 호출하는 프록시 빈을 얻을 수 있다. 이 빈으로 원격 서비스 접근이 메서드 호출 수준으로 추상화된다.
 4. WAR 파일을 빌드하여 톰캣에 배포 후 테스트를 진행하면 된다.
