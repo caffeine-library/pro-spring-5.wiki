@@ -1,7 +1,8 @@
-## 주제
-스터디를 진행한 뒤 나온 이야기나 토론거리를 매 주차별로 정리하는 공간입니다.
+## 챕터별 주제 정리
+[12장. 스프링 리모팅 사용하기](TODO)
 
-## 목차
+## 주차별 모임 기록
+
 - [210711] 1주차 스터디 정리 ([링크](https://github.com/caffeine-library/pro-spring-5/wiki/1%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC))
 
 - [210718] 2주차 스터디 정리 ([링크](https://github.com/caffeine-library/pro-spring-5/wiki/2%EC%A3%BC%EC%B0%A8-%EC%8A%A4%ED%84%B0%EB%94%94-%EB%82%B4%EC%9A%A9-%EC%A0%95%EB%A6%AC))
