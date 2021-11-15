@@ -143,10 +143,14 @@ public class RmiClientConfig {
 
 여태 구성한 서블릿을 톰캣에 배포하여야 한다.  WAR 파일 배포에 관한 [연관 글](https://xzio.tistory.com/1268) 참고가 필요하다. WAR 빌드 절차는 예제 프로젝트의`build.gradle`에 정의되어 있으므로 `remoting.war` 를 바로 빌드할 수 있다.
 
-톰캣에 배포 후 `http://localhost:8080/remoting` 접속 시  아래와 같은`index.html` 내용이 표시된다.  
-![image](https://user-images.githubusercontent.com/15683098/141786497-6782f3c8-abed-4d40-9640-66b6c40205d0.png)
+톰캣에 배포 후 localhost 접속시 아래처럼 `index.html` 내용이 표시되어야 한다.  
+| ![image](https://user-images.githubusercontent.com/15683098/141786497-6782f3c8-abed-4d40-9640-66b6c40205d0.png) |
+|:--:|
+| _http://localhost:8080/remoting 접속 정상 화면_|
 
-이제 3단계에서 작성한 테스트 코드를 IDE에서 실행해 보면 된다.![image](https://user-images.githubusercontent.com/15683098/141789833-946065c6-b32d-44d2-b6e4-15d7f5c58352.png)
+
+톰캣 배포가 정상적임을 확인했으면, 3단계에서 작성한 테스트 코드를 IDE에서 실행하면 된다.
+![image](https://user-images.githubusercontent.com/15683098/141789833-946065c6-b32d-44d2-b6e4-15d7f5c58352.png)
 
 # 요약
 1. 웹 애플리케이션을 구성한다.
