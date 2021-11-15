@@ -56,7 +56,7 @@ public class WebInitializer2 extends AbstractAnnotationConfigDispatcherServletIn
 }
 ```
 
-2) **HttpInvokerServiceExporter 빈 등록**
+2) **HttpInvokerServiceExporter 빈과 서비스 노출**
 
 이 빈을 `WebConfig` 클래스에 함께 구성해도 무방하지만, 웹 앱 인프라와 커스텀 서비스 빈은 분리하여 구성하는 것이 좋다. `HttpInvokerService` 클래스를 선언하고 `HttpInvokerServiceExporter` 빈을 등록하자. 이 빈은 `SingerService` 의 메서드를 HTTP로 원격 호출할 수 있도록 노출한다.
 
@@ -79,7 +79,7 @@ public class HttpInvokerConfig {
 `HttpInvokerServiceExporter` 빈은 노출하려는 서비스의 인터페이스와 구현체를 요구한다.
 
 
-## 서비스 프록시 생성 후 원격 호출
+## 서비스 프록시를 통한 원격 호출
 3) **서비스 프록시 생성과 테스트 코드 작성**
 
 테스트 코드를 만들어 원격 노출된 서비스가 잘 동작하는지 테스트할 것이다. 
@@ -146,3 +146,9 @@ public class RmiClientConfig {
 ![image](https://user-images.githubusercontent.com/15683098/141786497-6782f3c8-abed-4d40-9640-66b6c40205d0.png)
 
 이제 3단계에서 작성한 테스트 코드를 IDE에서 실행해 보면 된다.![image](https://user-images.githubusercontent.com/15683098/141789833-946065c6-b32d-44d2-b6e4-15d7f5c58352.png)
+
+# 요약
+1. 웹 애플리케이션을 구성한다.
+2. 서비스를 `HttpInvokerServiceExporter`를 사용해 노출한다.
+3. 원격 서비스의 HTTP 주소를 `HttpInvokerProxyFactoryBean`에 바인딩하면, 해당 서비스를 호출하는 프록시 빈을 얻을 수 있다. 이 빈으로 원격 서비스 접근이 메서드 호출 수준으로 추상화된다.
+4. WAR 파일을 빌드하여 톰캣에 배포 후 테스트를 진행하면 된다.
