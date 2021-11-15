@@ -7,13 +7,15 @@ https://github.com/gilbutITbook/006987/tree/master/chapter12/base-remote
 https://github.com/gilbutITbook/006987/tree/master/chapter12/spring-invoker
 
 ### 의존성
-| 역할                 | 의존성            |
-| -------------------- | ----------------- |
-| 영속성 서비스        | JPA2              |
-| 영속성 서비스 공급자 | Hibernate         |
-| Repository 추상화    | 스프링 데이터 JPA |
+| 목적             | 의존성         |
+| -------------- | ----------- |
+| 영속성 서비스        | JPA2        |
+| 영속성 서비스 공급자    | Hibernate   |
+| 임베디드 데이터베이스    | DB          |
+| Repository 추상화 | 스프링 데이터 JPA |
+| 웹 애플리케이션 구성    | 스프링 MVC     |
 
-### HTTP 인보커로 서비스 노출 
+## HTTP 인보커로 원격 서비스 노출 
 HTTP 인보커를 활용하여 서비스를 노출하는 4단계를 살펴본다.
 
 1) **웹 애플리케이션 컨텍스트 구성** 
