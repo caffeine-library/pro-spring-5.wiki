@@ -78,7 +78,9 @@ public class HttpInvokerConfig {
 ```
 `HttpInvokerServiceExporter` 빈은 노출하려는 서비스의 인터페이스와 구현체를 요구한다.
 
-3) **서비스 호출 테스트 작성**
+
+## 서비스 프록시 생성 후 원격 호출
+3) **서비스 프록시 생성과 테스트 코드 작성**
 
 테스트 코드를 만들어 원격 노출된 서비스가 잘 동작하는지 테스트할 것이다. 
 
@@ -133,6 +135,8 @@ public class RmiClientConfig {
 }
 
 ```
+
+## 배포 및 테스트
 
 4) **웹 서비스 배포하기**
 
