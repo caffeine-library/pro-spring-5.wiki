@@ -58,7 +58,8 @@ public class WebInitializer2 extends AbstractAnnotationConfigDispatcherServletIn
 
 2) **HttpInvokerServiceExporter 빈과 서비스 노출**
 
-이 빈을 `WebConfig` 클래스에 함께 구성해도 무방하지만, 웹 앱 인프라와 커스텀 서비스 빈은 분리하여 구성하는 것이 좋다. `HttpInvokerService` 클래스를 선언하고 `HttpInvokerServiceExporter` 빈을 등록하자. 이 빈은 `SingerService` 의 메서드를 HTTP로 원격 호출할 수 있도록 노출한다.
+이 빈을 `WebConfig` 클래스에 함께 구성해도 무방하지만, 웹 앱 인프라와 커스텀 서비스 빈은 분리하여 구성하는 것이 좋다. 그러니 `HttpInvokerConfig` 클래스에서 
+ `HttpInvokerServiceExporter` 빈을 등록하자. 이 빈은 `SingerService` 의 메서드를 HTTP로 원격 호출할 수 있도록 노출한다.
 
 ```java
 @Configuration
